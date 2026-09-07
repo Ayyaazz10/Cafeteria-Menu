@@ -29,3 +29,4 @@ College: G. Pullaiah College of Engineering and Technology
 - Daily specials section
 AAAA
 AAA
+AAA
